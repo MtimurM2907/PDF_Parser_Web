@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "pdf_parser_web.client", "pdf_parser_web.client\pdf_parser_web.client.esproj", "{2FA1818A-2792-20A4-3F13-804AAB4A19CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PDF_Parser_Web.Server", "PDF_Parser_Web.Server\PDF_Parser_Web.Server.csproj", "{0CCCEF39-B6E5-4E89-80CF-E654D5FBD7BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2FA1818A-2792-20A4-3F13-804AAB4A19CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FA1818A-2792-20A4-3F13-804AAB4A19CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FA1818A-2792-20A4-3F13-804AAB4A19CE}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{2FA1818A-2792-20A4-3F13-804AAB4A19CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FA1818A-2792-20A4-3F13-804AAB4A19CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2FA1818A-2792-20A4-3F13-804AAB4A19CE}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{0CCCEF39-B6E5-4E89-80CF-E654D5FBD7BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CCCEF39-B6E5-4E89-80CF-E654D5FBD7BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CCCEF39-B6E5-4E89-80CF-E654D5FBD7BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CCCEF39-B6E5-4E89-80CF-E654D5FBD7BA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B34136E2-4756-4DF6-8B86-A4AA806C52BF}
+	EndGlobalSection
+EndGlobal

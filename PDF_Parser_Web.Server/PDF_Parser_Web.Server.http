@@ -1,0 +1,6 @@
+@PDF_Parser_Web.Server_HostAddress = http://localhost:5201
+
+GET {{PDF_Parser_Web.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
